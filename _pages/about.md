@@ -1,70 +1,52 @@
 ---
-layout: single
-title: "About App Lab Studios"
+layout: splash
+title: "About"
 permalink: /about/
 author_profile: false
 share: false
 related: false
 comments: false
 read_time: false
+toc: false
 ---
 
-# About App Lab Studios
+<link rel="stylesheet" href="/assets/css/studio.css">
 
-**Build. Create. Play.**
+<div class="studio">
 
-App Lab Studios is an independent software
-development team focused on creating applications,
-games, and digital experiences.
+  <div class="studio-intro">
+    <h1>About App Lab Studios</h1>
 
-We started with a shared interest in technology,
-creativity, and building useful software.
+    <p>
+      App Lab Studios is an independent development
+      team creating applications, games, and
+      digital tools.
+    </p>
 
-Today, our three-person team is exploring
-productivity applications, presentation tools,
-interactive games, and cross-platform development.
+    <p>
+      We enjoy exploring new technologies,
+      solving problems, and transforming ideas
+      into working software.
+    </p>
+  </div>
 
-## Our Mission
+  <h2>Our Mission</h2>
 
-Our mission is to turn creative ideas into
-functional, accessible, and engaging digital
-experiences.
+  <p>
+    Build useful software, create original
+    experiences, and keep learning along the way.
+  </p>
 
-We aim to build software that is useful,
-enjoyable, and continually improving.
+  <div class="studio-actions">
+    <a class="studio-btn" href="/projects/">
+      Explore Projects
+    </a>
 
-## What We Build
+    <a class="studio-btn outline"
+       href="https://github.com/app-lab-studios"
+       target="_blank" rel="noopener noreferrer">
+      Visit GitHub
+    </a>
+  </div>
 
-### Applications
-
-Productivity software and utilities that help
-people organize information and accomplish tasks.
-
-### Games
-
-Interactive games that combine creativity,
-strategy, competition, and entertainment.
-
-### Creative Tools
-
-Applications that help users express ideas,
-design content, and create digital projects.
-
-## Our Development Approach
-
-We begin with ideas, create working prototypes,
-test how they perform, and refine them based
-on what we learn.
-
-Our long-term goal is to develop independent,
-cross-platform applications for desktop,
-mobile, and web platforms.
-
-## Follow Our Work
-
-We share publicly available projects through
-our GitHub organization and website.
-
-[View Our Projects](/projects/){: .btn .btn--primary }
-
-[GitHub](https://github.com/app-lab-studios){: .btn .btn--inverse }
+</div>
