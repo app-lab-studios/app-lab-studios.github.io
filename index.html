@@ -1,155 +1,63 @@
 ---
 layout: splash
 title: "Home"
+permalink: /
 author_profile: false
 share: false
 related: false
 comments: false
 read_time: false
-permalink: /
 ---
 
-<style>
-.studio-wrap {
-  max-width: 1120px;
-  margin: 0 auto;
-}
-.studio-hero {
-  text-align: center;
-  padding: 5rem 1.5rem;
-  background: linear-gradient(135deg, #13283b, #18273a);
-  border: 1px solid #315064;
-  border-radius: 18px;
-  margin-bottom: 3rem;
-}
-.studio-hero h1 {
-  color: #fff;
-  font-size: clamp(2.2rem, 5vw, 3.7rem);
-  margin-bottom: 1rem;
-}
-.studio-hero p {
-  color: #cbd5e1;
-  max-width: 650px;
-  margin: 0 auto 2rem;
-  line-height: 1.7;
-}
-.studio-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-.studio-button {
-  display: inline-block;
-  padding: 0.8rem 1.5rem;
-  border-radius: 8px;
-  font-weight: 600;
-  text-decoration: none !important;
-  background: #38bdf8;
-  color: #082f49 !important;
-}
-.studio-button:hover {
-  background: #7dd3fc;
-}
-.studio-button.secondary {
-  background: transparent;
-  color: #e2e8f0 !important;
-  border: 1px solid #94a3b8;
-}
-.studio-button.secondary:hover {
-  background: #334155;
-}
-.studio-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-  margin: 2rem 0 3rem;
-}
-.studio-card {
-  display: block;
-  padding: 2rem 1.4rem;
-  background: #192b3d;
-  border: 1px solid #35516a;
-  border-radius: 14px;
-  color: #e2e8f0 !important;
-  text-decoration: none !important;
-  transition: transform .2s, border-color .2s, box-shadow .2s;
-}
-.studio-card:hover {
-  transform: translateY(-5px);
-  border-color: #38bdf8;
-  box-shadow: 0 10px 30px rgba(0,0,0,.2);
-}
-.studio-card h3 {
-  color: #f8fafc;
-  margin: 0 0 0.75rem;
-}
-.studio-card p {
-  font-size: 0.9rem;
-  color: #cbd5e1;
-  margin: 0;
-}
-.studio-intro {
-  text-align: center;
-  max-width: 750px;
-  margin: 0 auto;
-}
-@media (max-width: 750px) {
-  .studio-grid { grid-template-columns: 1fr; }
-  .studio-hero { padding: 3rem 1rem; }
-}
-</style>
+<link rel="stylesheet" href="/assets/css/studio.css">
 
-<div class="studio-wrap">
+<div class="studio">
+
   <section class="studio-hero">
-    <h1>Build. Create. Play.</h1>
+    <h1>Welcome to App Lab Studios.</h1>
+
     <p>
-      Welcome to App Lab Studios. We're an independent
-      team developing innovative applications,
-      creative tools, and interactive games.
+      We're a team of three developers building
+      applications, games, and creative tools.
     </p>
+
     <div class="studio-actions">
-      <a href="/projects/" class="studio-button">
+      <a class="studio-btn" href="/projects/">
         Explore Our Projects
       </a>
-      <a href="/team/" class="studio-button secondary">
-        Meet the Team
+
+      <a class="studio-btn outline" href="/about/">
+        About Us
       </a>
     </div>
   </section>
 
-  <section class="studio-intro">
-    <h2>What We Create</h2>
-    <p>
-      From productivity software to imaginative
-      games, we explore ideas and turn them
-      into digital experiences.
-    </p>
-  </section>
+  <h2>What We Build</h2>
 
-  <section class="studio-grid">
-    <a href="/projects/#applications" class="studio-card">
-      <h3>Applications</h3>
-      <p>
-        Tools designed to help people organize,
-        create, and accomplish more.
-      </p>
+  <div class="studio-grid">
+
+    <a class="studio-card"
+       href="/projects/#applications">
+      <h3>💻 Applications</h3>
+      <p>Software that makes everyday tasks easier.</p>
     </a>
 
-    <a href="/projects/#games" class="studio-card">
-      <h3>Games</h3>
-      <p>
-        Interactive experiences built around
-        creativity, strategy, and fun.
-      </p>
+    <a class="studio-card"
+       href="/projects/#games">
+      <h3>🎮 Games</h3>
+      <p>Interactive experiences for players.</p>
     </a>
 
-    <a href="/projects/#creative-tools" class="studio-card">
-      <h3>Creative Tools</h3>
-      <p>
-        Digital tools for presentations,
-        ideas, and creative projects.
-      </p>
+    <a class="studio-card"
+       href="/projects/#creative-tools">
+      <h3>🎨 Creative Tools</h3>
+      <p>Tools for designing and creating.</p>
     </a>
-  </section>
+
+  </div>
+
+  <p class="studio-muted">
+    Have a look around and see what we're building.
+  </p>
+
 </div>
