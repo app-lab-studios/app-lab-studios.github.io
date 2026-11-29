@@ -9,14 +9,113 @@ read_time: false
 permalink: /
 ---
 
-<div style="text-align: center; padding: 4rem 1rem;">
-  <h1>Welcome to App Lab Studios</h1>
+<section class="studio-hero">
+  <h1>Build. Create. Play.</h1>
   <p>
-    We build innovative applications, games,
-    and digital experiences.
+    We create innovative applications,
+    useful tools, and immersive games.
   </p>
-  <p>
-    Explore our projects and meet our
-    development team.
-  </p>
+
+  <div class="studio-buttons">
+    <a href="#projects" class="btn btn--primary">
+      Explore Our Work
+    </a>
+    <a href="https://github.com/app-lab-studios"
+       class="btn btn--inverse">
+      GitHub
+    </a>
+  </div>
+</section>
+
+<h2 id="projects">Featured Projects</h2>
+
+<div class="feature__wrapper">
+  <div class="feature__item">
+    <div class="archive__item">
+      <h3>Align Nexus</h3>
+      <p>AI-powered productivity and organization.</p>
+      <a href="https://align-nexus.base44.app/"
+         class="btn btn--primary">
+        Explore Nexus
+      </a>
+    </div>
+  </div>
+
+  <div class="feature__item">
+    <div class="archive__item">
+      <h3>Rune Clash</h3>
+      <p>Pixel-art fantasy fighting RPG.</p>
+      <a href="https://rune-clash.base44.app/"
+         class="btn btn--primary">
+        Play Rune Clash
+      </a>
+    </div>
+  </div>
+
+  <div class="feature__item">
+    <div class="archive__item">
+      <h3>Designer's Slides</h3>
+      <p>Create and edit engaging presentations.</p>
+      <a href="https://designer-slides.base44.app/"
+         class="btn btn--primary">
+        Explore Slides
+      </a>
+    </div>
+  </div>
+
+  <div class="feature__item">
+    <div class="archive__item">
+      <h3>Astroid Dodge</h3>
+      <p>Dodge asteroids in a space arcade game.</p>
+      <a href="https://sly-build-dim-craft.base44.app/"
+         class="btn btn--primary">
+        Play Astroid Dodge
+      </a>
+    </div>
+  </div>
 </div>
+
+<style>
+.studio-hero {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  margin-bottom: 3rem;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg, #14233e, #1f3654
+  );
+  color: white;
+}
+
+.studio-hero h1 {
+  color: white;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+.studio-hero p {
+  color: #d5e3f4;
+  max-width: 600px;
+  margin: 1.5rem auto;
+}
+
+.studio-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.feature__item .archive__item {
+  padding: 1.5rem;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.feature__item .archive__item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+</style>
