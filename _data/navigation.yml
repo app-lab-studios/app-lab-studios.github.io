@@ -1,13 +1,12 @@
-
 main:
   - title: "Home"
     url: /
 
-  - title: "Our Work"
-    url: /#work
+  - title: "Projects"
+    url: /projects/
 
   - title: "Team"
-    url: /#team
+    url: /team/
 
   - title: "About"
-    url: /#about
+    url: /about/
