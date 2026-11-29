@@ -1,58 +1,50 @@
 ---
-layout: single
-title: "Our Team"
+layout: splash
+title: "Team"
 permalink: /team/
 author_profile: false
 share: false
 related: false
 comments: false
 read_time: false
+toc: false
 ---
 
-# Meet the Developers
+<link rel="stylesheet" href="/assets/css/studio.css">
 
-App Lab Studios is a three-person development
-team working together to create useful applications,
-interactive games, and creative digital experiences.
+<div class="studio">
 
-We bring different interests, ideas, and skills
-together to build projects from concept to prototype
-and, eventually, to public release.
+  <div class="studio-intro">
+    <h1>Meet the Team</h1>
+    <p>
+      Three developers. Different interests.
+      One shared passion for creating software.
+    </p>
+  </div>
 
-## Our Team
+  <div class="studio-grid">
 
-### Developer One
+    <div class="studio-card">
+      <h3>Developer One</h3>
+      <p>Co-founder and developer.</p>
+    </div>
 
-Co-founder and developer.
+    <div class="studio-card">
+      <h3>Developer Two</h3>
+      <p>Co-founder and developer.</p>
+    </div>
 
-Working on applications, software development,
-and the growth of App Lab Studios.
+    <div class="studio-card">
+      <h3>Developer Three</h3>
+      <p>Team member and developer.</p>
+    </div>
 
-### Developer Two
+  </div>
 
-Co-founder and developer.
+  <div class="studio-actions">
+    <a class="studio-btn" href="/projects/">
+      See What We're Building
+    </a>
+  </div>
 
-Contributing to software projects, experimentation,
-and game development.
-
-### Developer Three
-
-Team member and developer.
-
-Collaborating on our growing collection of
-applications, games, and digital projects.
-
----
-
-## How We Work
-
-We believe good software comes from curiosity,
-collaboration, experimentation, and continuous
-improvement.
-
-Our team works together to design, develop,
-test, and improve original projects.
-
-[Explore Our Projects](/projects/){: .btn .btn--primary }
-
-[Our GitHub](https://github.com/app-lab-studios){: .btn .btn--inverse }
+</div>
