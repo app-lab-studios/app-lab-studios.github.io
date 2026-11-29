@@ -1,4 +1,4 @@
- ---
+---
 layout: single
 title: "About App Lab Studios"
 permalink: /about/
